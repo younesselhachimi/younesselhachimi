@@ -2,7 +2,9 @@
  
 ### 🎓 Computer Science Engineering Student at UM6P College of Computing 🇲🇦
  
-I'm interested in Machine Learning, Data Science, Artificial Intelligence, and Software Engineering. I like taking projects all the way from an idea to an application people can run.
+Welcome to my GitHub profile! As a student and a passionate builder of AI and software projects, I use this space to share what I create and learn, from machine learning models and robot controllers to full applications. Feel free to look around and reach out!
+ 
+
  
 ## 📌 Featured Projects
  
